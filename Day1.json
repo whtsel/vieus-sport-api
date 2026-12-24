@@ -5,7 +5,7 @@
         "competition": "Turkey. Cup",
         "date_time": "24 December at 11:00",
         "parsed_datetime": "2026-12-24T11:00:00",
-        "is_live": false,
+        "is_live": true,
         "team_logos": [
             {
                 "team_name": "Gaziantep",
@@ -16,63 +16,38 @@
                 "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/5326.gif"
             }
         ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.062491"
-    },
-    "769457435": {
-        "matchup": "Zob Ahan – Kheybar Khorramabad",
-        "event_url": "https://livetv.sx/enx/eventinfo/769457435_zob_ahan_heybar_horramabad/",
-        "competition": "Iran. Pro League",
-        "date_time": "24 December at 12:30",
-        "parsed_datetime": "2026-12-24T12:30:00",
-        "is_live": false,
-        "team_logos": [
+        "streams": [
             {
-                "team_name": "Zob Ahan",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/30570.gif"
+                "language": "Croatian",
+                "flag_src": "https://cdn.livetv950.me/img/linkflag/29.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=268668&lang=en&eid=786442545&lid=3096186&ci=193&si=1",
+                "stream_title": "",
+                "stream_type": ""
             },
             {
-                "team_name": "Kheybar Khorramabad",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/30574.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.392660"
-    },
-    "786442546": {
-        "matchup": "Keciorengucu – Kocaelispor",
-        "event_url": "https://livetv.sx/enx/eventinfo/786442546_kechiorengydzhy_kodzhaelispor/",
-        "competition": "Turkey. Cup",
-        "date_time": "24 December at 13:00",
-        "parsed_datetime": "2026-12-24T13:00:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Keciorengucu",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/1223.gif"
+                "language": "Turkish",
+                "flag_src": "https://cdn.livetv950.me/img/linkflag/10.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=271862&lang=en&eid=786442545&lid=3102297&ci=193&si=1",
+                "stream_title": "",
+                "stream_type": ""
             },
             {
-                "team_name": "Kocaelispor",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/7072.gif"
+                "language": "Serbian",
+                "flag_src": "https://cdn.livetv950.me/img/linkflag/17.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=272751&lang=en&eid=786442545&lid=3112048&ci=193&si=1",
+                "stream_title": "",
+                "stream_type": ""
             }
         ],
-        "streams": [],
         "starting_lineups": {
             "home_team": [],
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.447750"
+        "last_updated": "2026-12-24T11:16:48.794106"
     },
     "786442550": {
         "matchup": "Besiktas – Eskisehirspor",
@@ -97,82 +72,7 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.456899"
-    },
-    "769672234": {
-        "matchup": "Fajr Sepasi – Shams Azar",
-        "event_url": "https://livetv.sx/enx/eventinfo/769672234_fadzhr_sepasi_shams_azar_kazvin/",
-        "competition": "Iran. Pro League",
-        "date_time": "24 December at 12:30",
-        "parsed_datetime": "2026-12-24T12:30:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Fajr Sepasi",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/5990.gif"
-            },
-            {
-                "team_name": "Shams Azar",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/30571.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.462364"
-    },
-    "769672233": {
-        "matchup": "Paykan – Sepahan",
-        "event_url": "https://livetv.sx/enx/eventinfo/769672233_paykan_sepahan/",
-        "competition": "Iran. Pro League",
-        "date_time": "24 December at 14:00",
-        "parsed_datetime": "2026-12-24T14:00:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Paykan",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/35156.gif"
-            },
-            {
-                "team_name": "Sepahan",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/5428.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.472138"
-    },
-    "786442547": {
-        "matchup": "Goztepe – Corum",
-        "event_url": "https://livetv.sx/enx/eventinfo/786442547_geztepe_chorum/",
-        "competition": "Turkey. Cup",
-        "date_time": "24 December at 15:00",
-        "parsed_datetime": "2026-12-24T15:00:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Goztepe",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/1106.gif"
-            },
-            {
-                "team_name": "Corum",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/9883.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.513591"
+        "last_updated": "2026-12-24T11:16:49.114430"
     },
     "786442549": {
         "matchup": "Trabzonspor – Sebat Genclikspor",
@@ -197,7 +97,158 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.522662"
+        "last_updated": "2026-12-24T11:16:49.144823"
+    },
+    "769457435": {
+        "matchup": "Zob Ahan – Kheybar Khorramabad",
+        "event_url": "https://livetv.sx/enx/eventinfo/769457435_zob_ahan_heybar_horramabad/",
+        "competition": "Iran. Pro League",
+        "date_time": "24 December at 12:30",
+        "parsed_datetime": "2026-12-24T12:30:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Zob Ahan",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/30570.gif"
+            },
+            {
+                "team_name": "Kheybar Khorramabad",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/30574.gif"
+            }
+        ],
+        "streams": [
+            {
+                "language": "Persian",
+                "flag_src": "https://cdn.livetv950.me/img/linkflag/33.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=272852&lang=en&eid=769457435&lid=3112830&ci=427&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            }
+        ],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:49.201604"
+    },
+    "786442546": {
+        "matchup": "Keciorengucu – Kocaelispor",
+        "event_url": "https://livetv.sx/enx/eventinfo/786442546_kechiorengydzhy_kodzhaelispor/",
+        "competition": "Turkey. Cup",
+        "date_time": "24 December at 13:00",
+        "parsed_datetime": "2026-12-24T13:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Keciorengucu",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/1223.gif"
+            },
+            {
+                "team_name": "Kocaelispor",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/7072.gif"
+            }
+        ],
+        "streams": [
+            {
+                "language": "Serbian",
+                "flag_src": "https://cdn.livetv950.me/img/linkflag/17.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=268670&lang=en&eid=786442546&lid=3096294&ci=193&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            },
+            {
+                "language": "Turkish",
+                "flag_src": "https://cdn.livetv950.me/img/linkflag/10.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=271862&lang=en&eid=786442546&lid=3102297&ci=193&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            }
+        ],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:49.236696"
+    },
+    "769672233": {
+        "matchup": "Paykan – Sepahan",
+        "event_url": "https://livetv.sx/enx/eventinfo/769672233_paykan_sepahan/",
+        "competition": "Iran. Pro League",
+        "date_time": "24 December at 14:00",
+        "parsed_datetime": "2026-12-24T14:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Paykan",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/35156.gif"
+            },
+            {
+                "team_name": "Sepahan",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/5428.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:49.270037"
+    },
+    "769672234": {
+        "matchup": "Fajr Sepasi – Shams Azar",
+        "event_url": "https://livetv.sx/enx/eventinfo/769672234_fadzhr_sepasi_shams_azar_kazvin/",
+        "competition": "Iran. Pro League",
+        "date_time": "24 December at 12:30",
+        "parsed_datetime": "2026-12-24T12:30:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Fajr Sepasi",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/5990.gif"
+            },
+            {
+                "team_name": "Shams Azar",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/30571.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:49.331478"
+    },
+    "786442547": {
+        "matchup": "Goztepe – Corum",
+        "event_url": "https://livetv.sx/enx/eventinfo/786442547_geztepe_chorum/",
+        "competition": "Turkey. Cup",
+        "date_time": "24 December at 15:00",
+        "parsed_datetime": "2026-12-24T15:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Goztepe",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/1106.gif"
+            },
+            {
+                "team_name": "Corum",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/9883.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:49.338014"
     },
     "769943379": {
         "matchup": "Al Ittihad – ZED",
@@ -343,7 +394,7 @@
                 "pts": "4"
             }
         ],
-        "last_updated": "2026-12-24T03:37:33.557979"
+        "last_updated": "2026-12-24T11:16:49.380990"
     },
     "770370479": {
         "matchup": "Petrojet – Modern Sport",
@@ -489,7 +540,7 @@
                 "pts": "4"
             }
         ],
-        "last_updated": "2026-12-24T03:37:33.591489"
+        "last_updated": "2026-12-24T11:16:49.658726"
     },
     "809592417": {
         "matchup": "Karvan – Sabail",
@@ -497,7 +548,7 @@
         "competition": "Azerbaijan. 1 League",
         "date_time": "24 December at 11:00",
         "parsed_datetime": "2026-12-24T11:00:00",
-        "is_live": false,
+        "is_live": true,
         "team_logos": [
             {
                 "team_name": "Karvan",
@@ -508,13 +559,113 @@
                 "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/1833.gif"
             }
         ],
+        "streams": [
+            {
+                "language": "Azerbaijani",
+                "flag_src": "https://cdn.livetv950.me/img/linkflag/23.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=youtube&c=MNLqHCxQdkc&lang=en&eid=809592417&lid=3112822&ci=5027&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            }
+        ],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:49.699530"
+    },
+    "805390109": {
+        "matchup": "Garhwal United (W) – Juba Sangha (W)",
+        "event_url": "https://livetv.sx/enx/eventinfo/805390109_garhwal_united_w_juba_sangha_w/",
+        "competition": "India. Women. IWL",
+        "date_time": "24 December at 14:30",
+        "parsed_datetime": "2026-12-24T14:30:00",
+        "is_live": false,
+        "team_logos": [],
         "streams": [],
         "starting_lineups": {
             "home_team": [],
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.621130"
+        "last_updated": "2026-12-24T11:16:49.730890"
+    },
+    "773414207": {
+        "matchup": "Al-Kahrabaa – Al-Mosul",
+        "event_url": "https://livetv.sx/enx/eventinfo/773414207_al_kahrabaa_mosul/",
+        "competition": "Iraq. Stars League",
+        "date_time": "24 December at 14:00",
+        "parsed_datetime": "2026-12-24T14:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al-Kahrabaa",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/27404.gif"
+            },
+            {
+                "team_name": "Al-Mosul",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/37772.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:49.811234"
+    },
+    "773414175": {
+        "matchup": "Karbalaa – Diyala",
+        "event_url": "https://livetv.sx/enx/eventinfo/773414175_kerbela_diala/",
+        "competition": "Iraq. Stars League",
+        "date_time": "24 December at 16:30",
+        "parsed_datetime": "2026-12-24T16:30:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Karbalaa",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/23280.gif"
+            },
+            {
+                "team_name": "Diyala",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/34009.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:49.880716"
+    },
+    "773414191": {
+        "matchup": "Al-Talaba – Erbil",
+        "event_url": "https://livetv.sx/enx/eventinfo/773414191_al_talaba_erbil/",
+        "competition": "Iraq. Stars League",
+        "date_time": "24 December at 16:30",
+        "parsed_datetime": "2026-12-24T16:30:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al-Talaba",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/9992.gif"
+            },
+            {
+                "team_name": "Erbil",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/12074.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:49.966110"
     },
     "769672205": {
         "matchup": "Al-Jazeera Amman – Al-Arabi Irbid",
@@ -600,123 +751,7 @@
                 "pts": "8"
             }
         ],
-        "last_updated": "2026-12-24T03:37:33.934140"
-    },
-    "805390109": {
-        "matchup": "Garhwal United (W) – Juba Sangha (W)",
-        "event_url": "https://livetv.sx/enx/eventinfo/805390109_garhwal_united_w_juba_sangha_w/",
-        "competition": "India. Women. IWL",
-        "date_time": "24 December at 14:30",
-        "parsed_datetime": "2026-12-24T14:30:00",
-        "is_live": false,
-        "team_logos": [],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:33.965306"
-    },
-    "773414175": {
-        "matchup": "Karbalaa – Diyala",
-        "event_url": "https://livetv.sx/enx/eventinfo/773414175_kerbela_diala/",
-        "competition": "Iraq. Stars League",
-        "date_time": "24 December at 16:30",
-        "parsed_datetime": "2026-12-24T16:30:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Karbalaa",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/23280.gif"
-            },
-            {
-                "team_name": "Diyala",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/34009.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:34.074393"
-    },
-    "773414207": {
-        "matchup": "Al-Kahrabaa – Al-Mosul",
-        "event_url": "https://livetv.sx/enx/eventinfo/773414207_al_kahrabaa_mosul/",
-        "competition": "Iraq. Stars League",
-        "date_time": "24 December at 14:00",
-        "parsed_datetime": "2026-12-24T14:00:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Al-Kahrabaa",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/27404.gif"
-            },
-            {
-                "team_name": "Al-Mosul",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/37772.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:34.098761"
-    },
-    "773414191": {
-        "matchup": "Al-Talaba – Erbil",
-        "event_url": "https://livetv.sx/enx/eventinfo/773414191_al_talaba_erbil/",
-        "competition": "Iraq. Stars League",
-        "date_time": "24 December at 16:30",
-        "parsed_datetime": "2026-12-24T16:30:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Al-Talaba",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/9992.gif"
-            },
-            {
-                "team_name": "Erbil",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/12074.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:34.123040"
-    },
-    "804339752": {
-        "matchup": "Bouri – Bahrain SC",
-        "event_url": "https://livetv.sx/enx/eventinfo/804339752_bouri_bahreyn_sk/",
-        "competition": "Bahrain. Second Division",
-        "date_time": "24 December at 17:00",
-        "parsed_datetime": "2026-12-24T17:00:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Bouri",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/32604.gif"
-            },
-            {
-                "team_name": "Bahrain SC",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/35593.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:34.160586"
+        "last_updated": "2026-12-24T11:16:50.036359"
     },
     "769649278": {
         "matchup": "Al Nasr Dubai – Khor Fakkan",
@@ -826,7 +861,32 @@
                 "pts": "9"
             }
         ],
-        "last_updated": "2026-12-24T03:37:34.191016"
+        "last_updated": "2026-12-24T11:16:50.040477"
+    },
+    "804339752": {
+        "matchup": "Bouri – Bahrain SC",
+        "event_url": "https://livetv.sx/enx/eventinfo/804339752_bouri_bahreyn_sk/",
+        "competition": "Bahrain. Second Division",
+        "date_time": "24 December at 17:00",
+        "parsed_datetime": "2026-12-24T17:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Bouri",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/32604.gif"
+            },
+            {
+                "team_name": "Bahrain SC",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/35593.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:50.070233"
     },
     "770016386": {
         "matchup": "Sharjah – Al Ain",
@@ -936,32 +996,7 @@
                 "pts": "9"
             }
         ],
-        "last_updated": "2026-12-24T03:37:34.222077"
-    },
-    "805112271": {
-        "matchup": "Al-Ittihad – Isa Town",
-        "event_url": "https://livetv.sx/enx/eventinfo/805112271_al_ittihad_isa_taun/",
-        "competition": "Bahrain. Second Division",
-        "date_time": "24 December at 17:00",
-        "parsed_datetime": "2026-12-24T17:00:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Al-Ittihad",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/1991.gif"
-            },
-            {
-                "team_name": "Isa Town",
-                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/11752.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-24T03:37:34.257797"
+        "last_updated": "2026-12-24T11:16:50.108701"
     },
     "804535668": {
         "matchup": "Qalali – Al-Budaiya",
@@ -986,7 +1021,32 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-24T03:37:34.270804"
+        "last_updated": "2026-12-24T11:16:50.249970"
+    },
+    "805112271": {
+        "matchup": "Al-Ittihad – Isa Town",
+        "event_url": "https://livetv.sx/enx/eventinfo/805112271_al_ittihad_isa_taun/",
+        "competition": "Bahrain. Second Division",
+        "date_time": "24 December at 17:00",
+        "parsed_datetime": "2026-12-24T17:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al-Ittihad",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/1991.gif"
+            },
+            {
+                "team_name": "Isa Town",
+                "logo_url": "https://cdn.livetv950.me/img/teams/fullsize/ods/11752.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-24T11:16:50.320109"
     },
     "770370480": {
         "matchup": "Cleopatra – Al-Ahly Cairo",
@@ -1132,7 +1192,7 @@
                 "pts": "4"
             }
         ],
-        "last_updated": "2026-12-24T03:37:34.702687"
+        "last_updated": "2026-12-24T11:16:50.481926"
     },
     "786032656": {
         "matchup": "Raja CA – WAC",
@@ -1254,6 +1314,6 @@
                 "pts": "4"
             }
         ],
-        "last_updated": "2026-12-24T03:37:34.713572"
+        "last_updated": "2026-12-24T11:16:50.534276"
     }
 }
