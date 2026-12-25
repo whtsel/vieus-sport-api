@@ -5,7 +5,7 @@
         "competition": "Bangladesh. Premier League",
         "date_time": "25 December at 9:30",
         "parsed_datetime": "2026-12-25T09:30:00",
-        "is_live": false,
+        "is_live": true,
         "team_logos": [
             {
                 "team_name": "PWD SC",
@@ -16,13 +16,22 @@
                 "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/11753.gif"
             }
         ],
-        "streams": [],
+        "streams": [
+            {
+                "language": "",
+                "flag_src": "https://cdn.livetv952.me/img/linkflag/0.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=youtube&c=f9Gn9r5lnjo&lang=en&eid=805975629&lid=3112916&ci=2380&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            }
+        ],
         "starting_lineups": {
             "home_team": [],
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:38.404364"
+        "last_updated": "2026-12-25T10:11:11.606775"
     },
     "772930666": {
         "matchup": "Persepolis – Chadormalu",
@@ -47,7 +56,7 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.069283"
+        "last_updated": "2026-12-25T10:11:11.922121"
     },
     "772768169": {
         "matchup": "Nassaji – Sanat Naft",
@@ -72,137 +81,57 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.089273"
+        "last_updated": "2026-12-25T10:11:11.941230"
     },
-    "805390110": {
-        "matchup": "East Bengal (W) – Nita FA (W)",
-        "event_url": "https://livetv.sx/enx/eventinfo/805390110_east_bengal_w_nita_fa_w/",
-        "competition": "India. Women. IWL",
-        "date_time": "25 December at 10:30",
-        "parsed_datetime": "2026-12-25T10:30:00",
-        "is_live": false,
-        "team_logos": [],
-        "streams": [],
+    "812287749": {
+        "matchup": "Ayeyawady United – Shan United",
+        "event_url": "https://livetv.sx/enx/eventinfo/812287749_ayeavadi_shan_ynayted/",
+        "competition": "Myanmar. National League",
+        "date_time": "25 December at 10:00",
+        "parsed_datetime": "2026-12-25T10:00:00",
+        "is_live": true,
+        "team_logos": [
+            {
+                "team_name": "Ayeyawady United",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/7309.gif"
+            },
+            {
+                "team_name": "Shan United",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/7307.gif"
+            }
+        ],
+        "streams": [
+            {
+                "language": "",
+                "flag_src": "https://cdn.livetv952.me/img/linkflag/0.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=youtube&c=CgKB6ZvqqSo&lang=en&eid=812287749&lid=3112913&ci=2612&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            }
+        ],
         "starting_lineups": {
             "home_team": [],
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.148567"
+        "last_updated": "2026-12-25T10:11:11.974317"
     },
-    "773267013": {
-        "matchup": "Manama – Al-Najma",
-        "event_url": "https://livetv.sx/enx/eventinfo/773267013_manama_al_nadzhma/",
-        "competition": "Bahrain. Premier League",
-        "date_time": "25 December at 16:00",
-        "parsed_datetime": "2026-12-25T16:00:00",
+    "812933816": {
+        "matchup": "Maccabi Netanya – Hapoel Kfar Saba",
+        "event_url": "https://livetv.sx/enx/eventinfo/812933816_makkabi_netania_hapoel_kfar_saba/",
+        "competition": "Israel. State Cup",
+        "date_time": "25 December at 13:00",
+        "parsed_datetime": "2026-12-25T13:00:00",
         "is_live": false,
         "team_logos": [
             {
-                "team_name": "Manama",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/29410.gif"
+                "team_name": "Maccabi Netanya",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/35232.gif"
             },
             {
-                "team_name": "Al-Najma",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/35591.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [
-            {
-                "pos": "1",
-                "team": "Al-Khaldiya",
-                "played": "10",
-                "pts": "22"
-            },
-            {
-                "pos": "2",
-                "team": "Al Riffa",
-                "played": "10",
-                "pts": "22"
-            },
-            {
-                "pos": "3",
-                "team": "Al Ittifaq Maqaba",
-                "played": "10",
-                "pts": "20"
-            },
-            {
-                "pos": "4",
-                "team": "Al-Muharraq",
-                "played": "10",
-                "pts": "17"
-            },
-            {
-                "pos": "5",
-                "team": "Sitra",
-                "played": "10",
-                "pts": "14"
-            },
-            {
-                "pos": "6",
-                "team": "Al-Ahli Manama",
-                "played": "10",
-                "pts": "13"
-            },
-            {
-                "pos": "7",
-                "team": "Manama",
-                "played": "10",
-                "pts": "13"
-            },
-            {
-                "pos": "8",
-                "team": "Al-Hidd",
-                "played": "10",
-                "pts": "11"
-            },
-            {
-                "pos": "9",
-                "team": "East Riffa",
-                "played": "10",
-                "pts": "10"
-            },
-            {
-                "pos": "10",
-                "team": "Al-Najma",
-                "played": "10",
-                "pts": "9"
-            },
-            {
-                "pos": "11",
-                "team": "A`Ali",
-                "played": "10",
-                "pts": "8"
-            },
-            {
-                "pos": "12",
-                "team": "Malkiya",
-                "played": "10",
-                "pts": "2"
-            }
-        ],
-        "last_updated": "2026-12-25T02:56:39.193230"
-    },
-    "806243706": {
-        "matchup": "Dhaka Wanderers Club – Bangladesh Police",
-        "event_url": "https://livetv.sx/enx/eventinfo/806243706_dakka_uonderers_klab_bangladesh_polis/",
-        "competition": "Bangladesh. Premier League",
-        "date_time": "25 December at 9:30",
-        "parsed_datetime": "2026-12-25T09:30:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Dhaka Wanderers Club",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/15592.gif"
-            },
-            {
-                "team_name": "Bangladesh Police",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/11944.gif"
+                "team_name": "Hapoel Kfar Saba",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/495.gif"
             }
         ],
         "streams": [],
@@ -211,265 +140,7 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.240523"
-    },
-    "773042783": {
-        "matchup": "Foolad – Gol Gohar",
-        "event_url": "https://livetv.sx/enx/eventinfo/773042783_fulad_gohar/",
-        "competition": "Iran. Pro League",
-        "date_time": "25 December at 14:30",
-        "parsed_datetime": "2026-12-25T14:30:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Foolad",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/38755.gif"
-            },
-            {
-                "team_name": "Gol Gohar",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/5439.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.247257"
-    },
-    "772944285": {
-        "matchup": "Al Jazira – Al Dhafra",
-        "event_url": "https://livetv.sx/enx/eventinfo/772944285_al_dzhazira_abu_dabi_al_zafra/",
-        "competition": "UAE. Pro League",
-        "date_time": "25 December at 13:50",
-        "parsed_datetime": "2026-12-25T13:50:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Al Jazira",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/9187.gif"
-            },
-            {
-                "team_name": "Al Dhafra",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/9186.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [
-            {
-                "pos": "1",
-                "team": "Al Jazira",
-                "played": "10",
-                "pts": "24"
-            },
-            {
-                "pos": "2",
-                "team": "Al Wasl",
-                "played": "12",
-                "pts": "24"
-            },
-            {
-                "pos": "3",
-                "team": "Al Ain",
-                "played": "11",
-                "pts": "23"
-            },
-            {
-                "pos": "4",
-                "team": "Shabab Al Ahli",
-                "played": "10",
-                "pts": "22"
-            },
-            {
-                "pos": "5",
-                "team": "Sharjah",
-                "played": "11",
-                "pts": "20"
-            },
-            {
-                "pos": "6",
-                "team": "Ajman",
-                "played": "11",
-                "pts": "15"
-            },
-            {
-                "pos": "7",
-                "team": "Al Nasr Dubai",
-                "played": "11",
-                "pts": "14"
-            },
-            {
-                "pos": "8",
-                "team": "Al Wahda",
-                "played": "10",
-                "pts": "14"
-            },
-            {
-                "pos": "9",
-                "team": "Kalba",
-                "played": "11",
-                "pts": "12"
-            },
-            {
-                "pos": "10",
-                "team": "Khor Fakkan",
-                "played": "11",
-                "pts": "9"
-            },
-            {
-                "pos": "11",
-                "team": "Al Dhafra",
-                "played": "11",
-                "pts": "9"
-            },
-            {
-                "pos": "12",
-                "team": "Hatta",
-                "played": "11",
-                "pts": "9"
-            },
-            {
-                "pos": "13",
-                "team": "Bani Yas",
-                "played": "11",
-                "pts": "9"
-            },
-            {
-                "pos": "14",
-                "team": "United",
-                "played": "11",
-                "pts": "9"
-            }
-        ],
-        "last_updated": "2026-12-25T02:56:39.279248"
-    },
-    "807824574": {
-        "matchup": "Mohammedan – Chattogram City",
-        "event_url": "https://livetv.sx/enx/eventinfo/807824574_mohammedan_dakka_chattogram_siti/",
-        "competition": "Bangladesh. Premier League",
-        "date_time": "25 December at 9:30",
-        "parsed_datetime": "2026-12-25T09:30:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Mohammedan",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/11864.gif"
-            },
-            {
-                "team_name": "Chattogram City",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/38565.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.303767"
-    },
-    "773267014": {
-        "matchup": "Al Ittifaq Maqaba – A`Ali",
-        "event_url": "https://livetv.sx/enx/eventinfo/773267014_al_ittifak_makaba_aali/",
-        "competition": "Bahrain. Premier League",
-        "date_time": "25 December at 16:00",
-        "parsed_datetime": "2026-12-25T16:00:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Al Ittifaq Maqaba",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/11057.gif"
-            },
-            {
-                "team_name": "A`Ali",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/31315.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [
-            {
-                "pos": "1",
-                "team": "Al-Khaldiya",
-                "played": "10",
-                "pts": "22"
-            },
-            {
-                "pos": "2",
-                "team": "Al Riffa",
-                "played": "10",
-                "pts": "22"
-            },
-            {
-                "pos": "3",
-                "team": "Al Ittifaq Maqaba",
-                "played": "10",
-                "pts": "20"
-            },
-            {
-                "pos": "4",
-                "team": "Al-Muharraq",
-                "played": "10",
-                "pts": "17"
-            },
-            {
-                "pos": "5",
-                "team": "Sitra",
-                "played": "10",
-                "pts": "14"
-            },
-            {
-                "pos": "6",
-                "team": "Al-Ahli Manama",
-                "played": "10",
-                "pts": "13"
-            },
-            {
-                "pos": "7",
-                "team": "Manama",
-                "played": "10",
-                "pts": "13"
-            },
-            {
-                "pos": "8",
-                "team": "Al-Hidd",
-                "played": "10",
-                "pts": "11"
-            },
-            {
-                "pos": "9",
-                "team": "East Riffa",
-                "played": "10",
-                "pts": "10"
-            },
-            {
-                "pos": "10",
-                "team": "Al-Najma",
-                "played": "10",
-                "pts": "9"
-            },
-            {
-                "pos": "11",
-                "team": "A`Ali",
-                "played": "10",
-                "pts": "8"
-            },
-            {
-                "pos": "12",
-                "team": "Malkiya",
-                "played": "10",
-                "pts": "2"
-            }
-        ],
-        "last_updated": "2026-12-25T02:56:39.351559"
+        "last_updated": "2026-12-25T10:11:11.992889"
     },
     "773350479": {
         "matchup": "Shabab Al Ahli – Al Wahda",
@@ -579,7 +250,473 @@
                 "pts": "9"
             }
         ],
-        "last_updated": "2026-12-25T02:56:39.371228"
+        "last_updated": "2026-12-25T10:11:12.037557"
+    },
+    "773042783": {
+        "matchup": "Foolad – Gol Gohar",
+        "event_url": "https://livetv.sx/enx/eventinfo/773042783_fulad_gohar/",
+        "competition": "Iran. Pro League",
+        "date_time": "25 December at 14:30",
+        "parsed_datetime": "2026-12-25T14:30:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Foolad",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/38755.gif"
+            },
+            {
+                "team_name": "Gol Gohar",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/5439.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-25T10:11:12.069534"
+    },
+    "772944285": {
+        "matchup": "Al Jazira – Al Dhafra",
+        "event_url": "https://livetv.sx/enx/eventinfo/772944285_al_dzhazira_abu_dabi_al_zafra/",
+        "competition": "UAE. Pro League",
+        "date_time": "25 December at 13:50",
+        "parsed_datetime": "2026-12-25T13:50:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al Jazira",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/9187.gif"
+            },
+            {
+                "team_name": "Al Dhafra",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/9186.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [
+            {
+                "pos": "1",
+                "team": "Al Jazira",
+                "played": "10",
+                "pts": "24"
+            },
+            {
+                "pos": "2",
+                "team": "Al Wasl",
+                "played": "12",
+                "pts": "24"
+            },
+            {
+                "pos": "3",
+                "team": "Al Ain",
+                "played": "11",
+                "pts": "23"
+            },
+            {
+                "pos": "4",
+                "team": "Shabab Al Ahli",
+                "played": "10",
+                "pts": "22"
+            },
+            {
+                "pos": "5",
+                "team": "Sharjah",
+                "played": "11",
+                "pts": "20"
+            },
+            {
+                "pos": "6",
+                "team": "Ajman",
+                "played": "11",
+                "pts": "15"
+            },
+            {
+                "pos": "7",
+                "team": "Al Nasr Dubai",
+                "played": "11",
+                "pts": "14"
+            },
+            {
+                "pos": "8",
+                "team": "Al Wahda",
+                "played": "10",
+                "pts": "14"
+            },
+            {
+                "pos": "9",
+                "team": "Kalba",
+                "played": "11",
+                "pts": "12"
+            },
+            {
+                "pos": "10",
+                "team": "Khor Fakkan",
+                "played": "11",
+                "pts": "9"
+            },
+            {
+                "pos": "11",
+                "team": "Al Dhafra",
+                "played": "11",
+                "pts": "9"
+            },
+            {
+                "pos": "12",
+                "team": "Hatta",
+                "played": "11",
+                "pts": "9"
+            },
+            {
+                "pos": "13",
+                "team": "Bani Yas",
+                "played": "11",
+                "pts": "9"
+            },
+            {
+                "pos": "14",
+                "team": "United",
+                "played": "11",
+                "pts": "9"
+            }
+        ],
+        "last_updated": "2026-12-25T10:11:12.126691"
+    },
+    "773267014": {
+        "matchup": "Al Ittifaq Maqaba – A`Ali",
+        "event_url": "https://livetv.sx/enx/eventinfo/773267014_al_ittifak_makaba_aali/",
+        "competition": "Bahrain. Premier League",
+        "date_time": "25 December at 16:00",
+        "parsed_datetime": "2026-12-25T16:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al Ittifaq Maqaba",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/11057.gif"
+            },
+            {
+                "team_name": "A`Ali",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/31315.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [
+            {
+                "pos": "1",
+                "team": "Al-Khaldiya",
+                "played": "10",
+                "pts": "22"
+            },
+            {
+                "pos": "2",
+                "team": "Al Riffa",
+                "played": "10",
+                "pts": "22"
+            },
+            {
+                "pos": "3",
+                "team": "Al Ittifaq Maqaba",
+                "played": "10",
+                "pts": "20"
+            },
+            {
+                "pos": "4",
+                "team": "Al-Muharraq",
+                "played": "10",
+                "pts": "17"
+            },
+            {
+                "pos": "5",
+                "team": "Sitra",
+                "played": "10",
+                "pts": "14"
+            },
+            {
+                "pos": "6",
+                "team": "Al-Ahli Manama",
+                "played": "10",
+                "pts": "13"
+            },
+            {
+                "pos": "7",
+                "team": "Manama",
+                "played": "10",
+                "pts": "13"
+            },
+            {
+                "pos": "8",
+                "team": "Al-Hidd",
+                "played": "10",
+                "pts": "11"
+            },
+            {
+                "pos": "9",
+                "team": "East Riffa",
+                "played": "10",
+                "pts": "10"
+            },
+            {
+                "pos": "10",
+                "team": "Al-Najma",
+                "played": "10",
+                "pts": "9"
+            },
+            {
+                "pos": "11",
+                "team": "A`Ali",
+                "played": "10",
+                "pts": "8"
+            },
+            {
+                "pos": "12",
+                "team": "Malkiya",
+                "played": "10",
+                "pts": "2"
+            }
+        ],
+        "last_updated": "2026-12-25T10:11:12.130903"
+    },
+    "773267013": {
+        "matchup": "Manama – Al-Najma",
+        "event_url": "https://livetv.sx/enx/eventinfo/773267013_manama_al_nadzhma/",
+        "competition": "Bahrain. Premier League",
+        "date_time": "25 December at 16:00",
+        "parsed_datetime": "2026-12-25T16:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Manama",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/29410.gif"
+            },
+            {
+                "team_name": "Al-Najma",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/35591.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [
+            {
+                "pos": "1",
+                "team": "Al-Khaldiya",
+                "played": "10",
+                "pts": "22"
+            },
+            {
+                "pos": "2",
+                "team": "Al Riffa",
+                "played": "10",
+                "pts": "22"
+            },
+            {
+                "pos": "3",
+                "team": "Al Ittifaq Maqaba",
+                "played": "10",
+                "pts": "20"
+            },
+            {
+                "pos": "4",
+                "team": "Al-Muharraq",
+                "played": "10",
+                "pts": "17"
+            },
+            {
+                "pos": "5",
+                "team": "Sitra",
+                "played": "10",
+                "pts": "14"
+            },
+            {
+                "pos": "6",
+                "team": "Al-Ahli Manama",
+                "played": "10",
+                "pts": "13"
+            },
+            {
+                "pos": "7",
+                "team": "Manama",
+                "played": "10",
+                "pts": "13"
+            },
+            {
+                "pos": "8",
+                "team": "Al-Hidd",
+                "played": "10",
+                "pts": "11"
+            },
+            {
+                "pos": "9",
+                "team": "East Riffa",
+                "played": "10",
+                "pts": "10"
+            },
+            {
+                "pos": "10",
+                "team": "Al-Najma",
+                "played": "10",
+                "pts": "9"
+            },
+            {
+                "pos": "11",
+                "team": "A`Ali",
+                "played": "10",
+                "pts": "8"
+            },
+            {
+                "pos": "12",
+                "team": "Malkiya",
+                "played": "10",
+                "pts": "2"
+            }
+        ],
+        "last_updated": "2026-12-25T10:11:12.138818"
+    },
+    "806243706": {
+        "matchup": "Dhaka Wanderers Club – Bangladesh Police",
+        "event_url": "https://livetv.sx/enx/eventinfo/806243706_dakka_uonderers_klab_bangladesh_polis/",
+        "competition": "Bangladesh. Premier League",
+        "date_time": "25 December at 9:30",
+        "parsed_datetime": "2026-12-25T09:30:00",
+        "is_live": true,
+        "team_logos": [
+            {
+                "team_name": "Dhaka Wanderers Club",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/15592.gif"
+            },
+            {
+                "team_name": "Bangladesh Police",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/11944.gif"
+            }
+        ],
+        "streams": [
+            {
+                "language": "",
+                "flag_src": "https://cdn.livetv952.me/img/linkflag/0.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=youtube&c=M19XLrnfgRg&lang=en&eid=806243706&lid=3112915&ci=2380&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            }
+        ],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-25T10:11:12.227483"
+    },
+    "812097991": {
+        "matchup": "Zaqatala – Sahdag",
+        "event_url": "https://livetv.sx/enx/eventinfo/812097991_zagatala_shahdag_kusari/",
+        "competition": "Azerbaijan. 1 League",
+        "date_time": "25 December at 11:00",
+        "parsed_datetime": "2026-12-25T11:00:00",
+        "is_live": true,
+        "team_logos": [
+            {
+                "team_name": "Zaqatala",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/27713.gif"
+            },
+            {
+                "team_name": "Sahdag",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/35862.gif"
+            }
+        ],
+        "streams": [
+            {
+                "language": "Azerbaijani",
+                "flag_src": "https://cdn.livetv952.me/img/linkflag/23.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=youtube&c=y09d2xDEAYs&lang=en&eid=812097991&lid=3112912&ci=5027&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            }
+        ],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-25T10:11:12.395987"
+    },
+    "805390110": {
+        "matchup": "East Bengal (W) – Nita FA (W)",
+        "event_url": "https://livetv.sx/enx/eventinfo/805390110_east_bengal_w_nita_fa_w/",
+        "competition": "India. Women. IWL",
+        "date_time": "25 December at 10:30",
+        "parsed_datetime": "2026-12-25T10:30:00",
+        "is_live": true,
+        "team_logos": [],
+        "streams": [
+            {
+                "language": "English",
+                "flag_src": "https://cdn.livetv952.me/img/linkflag/2.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=youtube&c=ZS0sXuzSLus&lang=en&eid=805390110&lid=3112536&ci=7257&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            },
+            {
+                "language": "Hindi",
+                "flag_src": "https://cdn.livetv952.me/img/linkflag/40.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=youtube&c=skQCoLm1q9Y&lang=en&eid=805390110&lid=3112541&ci=7257&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            }
+        ],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-25T10:11:12.572671"
+    },
+    "807824574": {
+        "matchup": "Mohammedan – Chattogram City",
+        "event_url": "https://livetv.sx/enx/eventinfo/807824574_mohammedan_dakka_chattogram_siti/",
+        "competition": "Bangladesh. Premier League",
+        "date_time": "25 December at 9:30",
+        "parsed_datetime": "2026-12-25T09:30:00",
+        "is_live": true,
+        "team_logos": [
+            {
+                "team_name": "Mohammedan",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/11864.gif"
+            },
+            {
+                "team_name": "Chattogram City",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/38565.gif"
+            }
+        ],
+        "streams": [
+            {
+                "language": "",
+                "flag_src": "https://cdn.livetv952.me/img/linkflag/0.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=youtube&c=waVe2JieWd0&lang=en&eid=807824574&lid=3112914&ci=2380&si=1",
+                "stream_title": "",
+                "stream_type": ""
+            }
+        ],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-25T10:11:12.593203"
     },
     "773414193": {
         "matchup": "Al-Shorta – Al-Quwa",
@@ -598,38 +735,38 @@
                 "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/10787.gif"
             }
         ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.744405"
-    },
-    "812097991": {
-        "matchup": "Zaqatala – Sahdag",
-        "event_url": "https://livetv.sx/enx/eventinfo/812097991_zagatala_shahdag_kusari/",
-        "competition": "Azerbaijan. 1 League",
-        "date_time": "25 December at 11:00",
-        "parsed_datetime": "2026-12-25T11:00:00",
-        "is_live": false,
-        "team_logos": [
+        "streams": [
             {
-                "team_name": "Zaqatala",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/27713.gif"
-            },
-            {
-                "team_name": "Sahdag",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/35862.gif"
+                "language": "Arabic",
+                "flag_src": "https://cdn.livetv952.me/img/linkflag/5.png",
+                "bitrate": "Bit Rate (Kbps)",
+                "stream_url": "https://livetv.sx/webplayer2.php?t=youtube&c=kwrhYuPjosY&lang=en&eid=773414193&lid=3112926&ci=8968&si=1",
+                "stream_title": "",
+                "stream_type": ""
             }
         ],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-25T10:11:12.613129"
+    },
+    "805390111": {
+        "matchup": "HOPS (W) – Kickstart (W)",
+        "event_url": "https://livetv.sx/enx/eventinfo/805390111_hops_w_kickstart_w/",
+        "competition": "India. Women. IWL",
+        "date_time": "25 December at 14:30",
+        "parsed_datetime": "2026-12-25T14:30:00",
+        "is_live": false,
+        "team_logos": [],
         "streams": [],
         "starting_lineups": {
             "home_team": [],
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.774731"
+        "last_updated": "2026-12-25T10:11:12.631508"
     },
     "773414185": {
         "matchup": "Ghaz Al-Shamal – Al-Naft",
@@ -654,7 +791,7 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.879661"
+        "last_updated": "2026-12-25T10:11:12.706849"
     },
     "773414188": {
         "matchup": "Al-Zawraa – Al-Karma",
@@ -679,48 +816,7 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.893463"
-    },
-    "805390111": {
-        "matchup": "HOPS (W) – Kickstart (W)",
-        "event_url": "https://livetv.sx/enx/eventinfo/805390111_hops_w_kickstart_w/",
-        "competition": "India. Women. IWL",
-        "date_time": "25 December at 14:30",
-        "parsed_datetime": "2026-12-25T14:30:00",
-        "is_live": false,
-        "team_logos": [],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.920464"
-    },
-    "802917131": {
-        "matchup": "Al Tadamun Buri – Al-Shabab Manama",
-        "event_url": "https://livetv.sx/enx/eventinfo/802917131_al_tadamun_buri_al_shabab/",
-        "competition": "Bahrain. Second Division",
-        "date_time": "25 December at 16:00",
-        "parsed_datetime": "2026-12-25T16:00:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Al Tadamun Buri",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/11698.gif"
-            },
-            {
-                "team_name": "Al-Shabab Manama",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/6691.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.955101"
+        "last_updated": "2026-12-25T10:11:12.744927"
     },
     "773268175": {
         "matchup": "Newroz – Al-Karkh",
@@ -745,32 +841,7 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:39.988114"
-    },
-    "773414200": {
-        "matchup": "Al-Minaa – Al Jolan",
-        "event_url": "https://livetv.sx/enx/eventinfo/773414200_al_minaa_al_dzholan/",
-        "competition": "Iraq. Stars League",
-        "date_time": "25 December at 16:00",
-        "parsed_datetime": "2026-12-25T16:00:00",
-        "is_live": false,
-        "team_logos": [
-            {
-                "team_name": "Al-Minaa",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/35656.gif"
-            },
-            {
-                "team_name": "Al Jolan",
-                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/37119.gif"
-            }
-        ],
-        "streams": [],
-        "starting_lineups": {
-            "home_team": [],
-            "away_team": []
-        },
-        "league_table": [],
-        "last_updated": "2026-12-25T02:56:40.006252"
+        "last_updated": "2026-12-25T10:11:12.789975"
     },
     "770076754": {
         "matchup": "Al-Ramtha – Al-Wehdat",
@@ -856,7 +927,57 @@
                 "pts": "8"
             }
         ],
-        "last_updated": "2026-12-25T02:56:40.040707"
+        "last_updated": "2026-12-25T10:11:12.863401"
+    },
+    "802917131": {
+        "matchup": "Al Tadamun Buri – Al-Shabab Manama",
+        "event_url": "https://livetv.sx/enx/eventinfo/802917131_al_tadamun_buri_al_shabab/",
+        "competition": "Bahrain. Second Division",
+        "date_time": "25 December at 16:00",
+        "parsed_datetime": "2026-12-25T16:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al Tadamun Buri",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/11698.gif"
+            },
+            {
+                "team_name": "Al-Shabab Manama",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/6691.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-25T10:11:12.882432"
+    },
+    "773414200": {
+        "matchup": "Al-Minaa – Al Jolan",
+        "event_url": "https://livetv.sx/enx/eventinfo/773414200_al_minaa_al_dzholan/",
+        "competition": "Iraq. Stars League",
+        "date_time": "25 December at 16:00",
+        "parsed_datetime": "2026-12-25T16:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al-Minaa",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/35656.gif"
+            },
+            {
+                "team_name": "Al Jolan",
+                "logo_url": "https://cdn.livetv952.me/img/teams/fullsize/ods/37119.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-25T10:11:12.908132"
     },
     "810674964": {
         "matchup": "Al Tadamun Buri – Al-Shabab Manama",
@@ -881,14 +1002,14 @@
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-25T02:56:40.069496"
+        "last_updated": "2026-12-25T10:11:13.250728"
     },
     "786032657": {
         "matchup": "KACM – FUS Rabat",
         "event_url": "https://livetv.sx/enx/eventinfo/786032657_kavkab_marrakesh_fys_rabat/",
         "competition": "Morocco. Botola Pro",
-        "date_time": "25 December at 21:00",
-        "parsed_datetime": "2026-12-25T21:00:00",
+        "date_time": "25 December at 17:00",
+        "parsed_datetime": "2026-12-25T17:00:00",
         "is_live": false,
         "team_logos": [
             {
@@ -1003,6 +1124,6 @@
                 "pts": "4"
             }
         ],
-        "last_updated": "2026-12-25T02:56:40.498308"
+        "last_updated": "2026-12-25T10:11:13.360091"
     }
 }
