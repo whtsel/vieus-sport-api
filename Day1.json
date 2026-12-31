@@ -1,102 +1,897 @@
 {
-    "789791955": {
-        "matchup": "Germany U-20 –   Slovakia U-20",
-        "event_url": "https://livetv.sx/enx/eventinfo/789791955__germany_u_20__slovakia_u_20/",
-        "competition": "General",
-        "date_time": "23:30 (World U20 Championship)",
-        "parsed_datetime": "",
+    "822217636": {
+        "matchup": "Cartagines – Deportivo Saprissa",
+        "event_url": "https://livetv.sx/enx/eventinfo/822217636_kartahines_deportivo_saprissa/",
+        "competition": "Costa Rica. Primera Division",
+        "date_time": "31 December at 3:00",
+        "parsed_datetime": "2026-12-31T03:00:00",
         "is_live": true,
         "team_logos": [
             {
-                "team_name": "Germany U-20",
-                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/flag50.gif"
+                "team_name": "Cartagines",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/1129.gif"
             },
             {
-                "team_name": "Slovakia U-20",
-                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/flag181.gif"
+                "team_name": "Deportivo Saprissa",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/776.gif"
             }
         ],
-        "streams": [
-            {
-                "language": "English",
-                "flag_src": "https://cdn.livetv954.me/img/linkflag/2.png",
-                "bitrate": "Bit Rate (Kbps)",
-                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=269782&lang=en&eid=789791955&lid=3096786&ci=1491&si=2",
-                "stream_title": "",
-                "stream_type": ""
-            },
-            {
-                "language": "English",
-                "flag_src": "https://cdn.livetv954.me/img/linkflag/2.png",
-                "bitrate": "Bit Rate (Kbps)",
-                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=271858&lang=en&eid=789791955&lid=3104572&ci=1491&si=2",
-                "stream_title": "",
-                "stream_type": ""
-            },
-            {
-                "language": "Slovak",
-                "flag_src": "https://cdn.livetv954.me/img/linkflag/27.png",
-                "bitrate": "Bit Rate (Kbps)",
-                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=271561&lang=en&eid=789791955&lid=3099375&ci=1491&si=2",
-                "stream_title": "",
-                "stream_type": ""
-            },
-            {
-                "language": "German",
-                "flag_src": "https://cdn.livetv954.me/img/linkflag/13.png",
-                "bitrate": "Bit Rate (Kbps)",
-                "stream_url": "https://livetv.sx/webplayer2.php?t=tvope&c=269266&lang=en&eid=789791955&lid=3111171&ci=1491&si=2",
-                "stream_title": "",
-                "stream_type": ""
-            }
-        ],
+        "streams": [],
         "starting_lineups": {
-            "home_team": [],
-            "away_team": []
+            "home_team": [
+                "01.",
+                "Kevin Briceno",
+                "(G)",
+                "15.",
+                "Luis Flores",
+                "20.",
+                "Diego Mesen",
+                "18.",
+                "Carlos Barahona",
+                "22.",
+                "Joaquin Hernandez",
+                "02.",
+                "Randal Cordero",
+                "07.",
+                "Manuel Moran",
+                "13.",
+                "Juan Gaete",
+                "12.",
+                "Jose Quiros",
+                "09.",
+                "Jose Gonzalez",
+                "30.",
+                "Andrey Mora"
+            ],
+            "away_team": [
+                "40.",
+                "Abraham Madriz",
+                "(G)",
+                "28.",
+                "Gerson Torres",
+                "21.",
+                "Fidel Escobar",
+                "15.",
+                "Douglas Sequeira",
+                "25.",
+                "Sebastian Acuna",
+                "26.",
+                "Andrey Soto",
+                "27.",
+                "Samir Taylor",
+                "07.",
+                "Newton Williams",
+                "20.",
+                "Mariano Torres",
+                "23.",
+                "Luis Paradela",
+                "05.",
+                "Joseph Mora"
+            ]
         },
-        "league_table": [],
-        "last_updated": "2026-12-30T22:42:33.629344"
+        "league_table": [
+            {
+                "pos": "1",
+                "team": "Cartagines",
+                "played": "0",
+                "pts": "0"
+            },
+            {
+                "pos": "2",
+                "team": "Herediano",
+                "played": "0",
+                "pts": "0"
+            },
+            {
+                "pos": "3",
+                "team": "San Carlos",
+                "played": "0",
+                "pts": "0"
+            },
+            {
+                "pos": "4",
+                "team": "Deportivo Saprissa",
+                "played": "0",
+                "pts": "0"
+            },
+            {
+                "pos": "5",
+                "team": "Escorpiones",
+                "played": "0",
+                "pts": "0"
+            },
+            {
+                "pos": "6",
+                "team": "Inter San Carlos",
+                "played": "0",
+                "pts": "0"
+            },
+            {
+                "pos": "7",
+                "team": "Alajuelense",
+                "played": "0",
+                "pts": "0"
+            },
+            {
+                "pos": "8",
+                "team": "Perez Zeledon",
+                "played": "0",
+                "pts": "0"
+            },
+            {
+                "pos": "9",
+                "team": "Puntarenas",
+                "played": "0",
+                "pts": "0"
+            },
+            {
+                "pos": "10",
+                "team": "Sporting San Jose",
+                "played": "0",
+                "pts": "0"
+            }
+        ],
+        "last_updated": "2026-12-31T03:30:54.435994"
     },
-    "827449493": {
-        "matchup": "Glasgow Clan –  Belfast Giants",
-        "event_url": "https://livetv.sx/enx/eventinfo/827449493_glasgow_clan_belfast_giants/",
-        "competition": "General",
-        "date_time": "20:30 (United Kingdom. EIHL)",
-        "parsed_datetime": "",
-        "is_live": true,
+    "791901647": {
+        "matchup": "Zamalek – Al Sharkeyah-ENPPI",
+        "event_url": "https://livetv.sx/enx/eventinfo/791901647_zamalek_al_sharkia_enppi/",
+        "competition": "Egypt. Cup",
+        "date_time": "31 December at 14:00",
+        "parsed_datetime": "2026-12-31T14:00:00",
+        "is_live": false,
         "team_logos": [
             {
-                "team_name": "Glasgow Clan",
-                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/17567.gif"
+                "team_name": "Zamalek",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/1548.gif"
             },
             {
-                "team_name": "Belfast Giants",
-                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/17565.gif"
+                "team_name": "Al Sharkeyah-ENPPI",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/38547.gif"
             }
         ],
-        "streams": [
-            {
-                "language": "English",
-                "flag_src": "https://cdn.livetv954.me/img/linkflag/2.png",
-                "bitrate": "Bit Rate (Kbps)",
-                "stream_url": "https://livetv.sx/webplayer.php?t=ifr&c=3114141&lang=en&eid=827449493&lid=3114141&ci=1021&si=2",
-                "stream_title": "пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ",
-                "stream_type": "Web"
-            },
-            {
-                "language": "English",
-                "flag_src": "https://cdn.livetv954.me/img/linkflag/2.png",
-                "bitrate": "Bit Rate (Kbps)",
-                "stream_url": "https://livetv.sx/webplayer2.php?t=acestream&c=4903ca695edb64bc72ae29eb85a5333ba0139537&lang=en&eid=827449493&lid=2874936&ci=1021&si=2",
-                "stream_title": "",
-                "stream_type": ""
-            }
-        ],
+        "streams": [],
         "starting_lineups": {
             "home_team": [],
             "away_team": []
         },
         "league_table": [],
-        "last_updated": "2026-12-30T22:42:34.058531"
+        "last_updated": "2026-12-31T03:30:54.845763"
+    },
+    "791901648": {
+        "matchup": "Pyramids – National Bank",
+        "event_url": "https://livetv.sx/enx/eventinfo/791901648_piramids_neyshnl_bank/",
+        "competition": "Egypt. Cup",
+        "date_time": "31 December at 14:00",
+        "parsed_datetime": "2026-12-31T14:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Pyramids",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/28215.gif"
+            },
+            {
+                "team_name": "National Bank",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/2075.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-31T03:30:54.908180"
+    },
+    "783143147": {
+        "matchup": "Duhok – Al-Kahrabaa",
+        "event_url": "https://livetv.sx/enx/eventinfo/783143147_duhok_al_kahrabaa/",
+        "competition": "Iraq. Stars League",
+        "date_time": "31 December at 12:15",
+        "parsed_datetime": "2026-12-31T12:15:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Duhok",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/35659.gif"
+            },
+            {
+                "team_name": "Al-Kahrabaa",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/27404.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-31T03:30:54.934265"
+    },
+    "790671826": {
+        "matchup": "Central Coast Mariners – Melbourne City",
+        "event_url": "https://livetv.sx/enx/eventinfo/790671826_central_kost_mariners_melburn_siti/",
+        "competition": "Australia. Women. A-League",
+        "date_time": "31 December at 6:15",
+        "parsed_datetime": "2026-12-31T06:15:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Central Coast Mariners (W)",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/27536.gif"
+            },
+            {
+                "team_name": "Melbourne City (W)",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/11017.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-31T03:30:54.990264"
+    },
+    "791525532": {
+        "matchup": "Doqarah – Al-Ramtha",
+        "event_url": "https://livetv.sx/enx/eventinfo/791525532_dokara_al_ramtha/",
+        "competition": "Jordan. Premier League",
+        "date_time": "31 December at 13:00",
+        "parsed_datetime": "2026-12-31T13:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Doqarah",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/32667.gif"
+            },
+            {
+                "team_name": "Al-Ramtha",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/6651.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [
+            {
+                "pos": "1",
+                "team": "Al-Faisaly Amman",
+                "played": "13",
+                "pts": "23"
+            },
+            {
+                "pos": "2",
+                "team": "Al-Ramtha",
+                "played": "12",
+                "pts": "22"
+            },
+            {
+                "pos": "3",
+                "team": "Al-Hussein",
+                "played": "13",
+                "pts": "22"
+            },
+            {
+                "pos": "4",
+                "team": "Al-Wehdat",
+                "played": "13",
+                "pts": "21"
+            },
+            {
+                "pos": "5",
+                "team": "Al-Arabi Irbid",
+                "played": "13",
+                "pts": "17"
+            },
+            {
+                "pos": "6",
+                "team": "Al-Jazeera Amman",
+                "played": "13",
+                "pts": "16"
+            },
+            {
+                "pos": "7",
+                "team": "Al-Salt",
+                "played": "13",
+                "pts": "16"
+            },
+            {
+                "pos": "8",
+                "team": "Al-Baqa`a",
+                "played": "13",
+                "pts": "14"
+            },
+            {
+                "pos": "9",
+                "team": "Shabab Al-Ordon",
+                "played": "13",
+                "pts": "12"
+            },
+            {
+                "pos": "10",
+                "team": "Doqarah",
+                "played": "12",
+                "pts": "8"
+            }
+        ],
+        "last_updated": "2026-12-31T03:30:54.990281"
+    },
+    "791023409": {
+        "matchup": "Central Coast Mariners – Melbourne City",
+        "event_url": "https://livetv.sx/enx/eventinfo/791023409_central_kost_mariners_melburn_siti/",
+        "competition": "Australia. A-League",
+        "date_time": "31 December at 9:00",
+        "parsed_datetime": "2026-12-31T09:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Central Coast Mariners",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/577.gif"
+            },
+            {
+                "team_name": "Melbourne City",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/1625.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [
+            {
+                "pos": "1",
+                "team": "Wellington Phoenix",
+                "played": "9",
+                "pts": "19"
+            },
+            {
+                "pos": "2",
+                "team": "Western Sydney",
+                "played": "9",
+                "pts": "17"
+            },
+            {
+                "pos": "3",
+                "team": "Sydney",
+                "played": "9",
+                "pts": "16"
+            },
+            {
+                "pos": "4",
+                "team": "Macarthur",
+                "played": "9",
+                "pts": "15"
+            },
+            {
+                "pos": "5",
+                "team": "Melbourne City",
+                "played": "8",
+                "pts": "14"
+            },
+            {
+                "pos": "6",
+                "team": "Brisbane Roar",
+                "played": "8",
+                "pts": "14"
+            },
+            {
+                "pos": "7",
+                "team": "Auckland",
+                "played": "9",
+                "pts": "12"
+            },
+            {
+                "pos": "8",
+                "team": "Perth Glory",
+                "played": "9",
+                "pts": "10"
+            },
+            {
+                "pos": "9",
+                "team": "Melbourne Victory",
+                "played": "9",
+                "pts": "9"
+            },
+            {
+                "pos": "10",
+                "team": "Central Coast Mariners",
+                "played": "9",
+                "pts": "6"
+            },
+            {
+                "pos": "11",
+                "team": "Adelaide United",
+                "played": "9",
+                "pts": "5"
+            },
+            {
+                "pos": "12",
+                "team": "Newcastle Jets",
+                "played": "7",
+                "pts": "3"
+            }
+        ],
+        "last_updated": "2026-12-31T03:30:55.021509"
+    },
+    "791922254": {
+        "matchup": "Al-Kholood – Al-Hazem",
+        "event_url": "https://livetv.sx/enx/eventinfo/791922254_al_holud_al_hazm/",
+        "competition": "Saudi Arabia. Pro League",
+        "date_time": "31 December at 16:10",
+        "parsed_datetime": "2026-12-31T16:10:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al-Kholood",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/35361.gif"
+            },
+            {
+                "team_name": "Al-Hazem",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/33055.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [
+            {
+                "pos": "1",
+                "team": "Al-Hilal Riyadh",
+                "played": "16",
+                "pts": "43"
+            },
+            {
+                "pos": "2",
+                "team": "Al Nassr",
+                "played": "16",
+                "pts": "40"
+            },
+            {
+                "pos": "3",
+                "team": "Al Quadisiya",
+                "played": "16",
+                "pts": "37"
+            },
+            {
+                "pos": "4",
+                "team": "Al Ahli Jeddah",
+                "played": "16",
+                "pts": "34"
+            },
+            {
+                "pos": "5",
+                "team": "Al-Ittihad Jeddah",
+                "played": "16",
+                "pts": "33"
+            },
+            {
+                "pos": "6",
+                "team": "Al-Shabab Riyadh",
+                "played": "16",
+                "pts": "24"
+            },
+            {
+                "pos": "7",
+                "team": "Neom",
+                "played": "16",
+                "pts": "23"
+            },
+            {
+                "pos": "8",
+                "team": "Al-Kholood",
+                "played": "16",
+                "pts": "23"
+            },
+            {
+                "pos": "9",
+                "team": "Al-Ettifaq",
+                "played": "16",
+                "pts": "22"
+            },
+            {
+                "pos": "10",
+                "team": "Al-Diriyah",
+                "played": "16",
+                "pts": "20"
+            },
+            {
+                "pos": "11",
+                "team": "Al-Khaleej",
+                "played": "16",
+                "pts": "16"
+            },
+            {
+                "pos": "12",
+                "team": "Al-Fayha",
+                "played": "16",
+                "pts": "15"
+            },
+            {
+                "pos": "13",
+                "team": "Al Faisaly",
+                "played": "16",
+                "pts": "14"
+            },
+            {
+                "pos": "14",
+                "team": "Al-Hazem",
+                "played": "16",
+                "pts": "13"
+            },
+            {
+                "pos": "15",
+                "team": "Al-Riyadh",
+                "played": "16",
+                "pts": "13"
+            },
+            {
+                "pos": "16",
+                "team": "Al-Taawoun",
+                "played": "16",
+                "pts": "12"
+            },
+            {
+                "pos": "17",
+                "team": "Al-Fateh",
+                "played": "16",
+                "pts": "9"
+            },
+            {
+                "pos": "18",
+                "team": "Abha",
+                "played": "16",
+                "pts": "5"
+            }
+        ],
+        "last_updated": "2026-12-31T03:30:55.112555"
+    },
+    "791670975": {
+        "matchup": "Al-Ettifaq – Al-Fayha",
+        "event_url": "https://livetv.sx/enx/eventinfo/791670975_al_ittifak_dammam_al_feyha/",
+        "competition": "Saudi Arabia. Pro League",
+        "date_time": "31 December at 14:10",
+        "parsed_datetime": "2026-12-31T14:10:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al-Ettifaq",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/1530.gif"
+            },
+            {
+                "team_name": "Al-Fayha",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/30587.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [
+            {
+                "pos": "1",
+                "team": "Al-Hilal Riyadh",
+                "played": "16",
+                "pts": "43"
+            },
+            {
+                "pos": "2",
+                "team": "Al Nassr",
+                "played": "16",
+                "pts": "40"
+            },
+            {
+                "pos": "3",
+                "team": "Al Quadisiya",
+                "played": "16",
+                "pts": "37"
+            },
+            {
+                "pos": "4",
+                "team": "Al Ahli Jeddah",
+                "played": "16",
+                "pts": "34"
+            },
+            {
+                "pos": "5",
+                "team": "Al-Ittihad Jeddah",
+                "played": "16",
+                "pts": "33"
+            },
+            {
+                "pos": "6",
+                "team": "Al-Shabab Riyadh",
+                "played": "16",
+                "pts": "24"
+            },
+            {
+                "pos": "7",
+                "team": "Neom",
+                "played": "16",
+                "pts": "23"
+            },
+            {
+                "pos": "8",
+                "team": "Al-Kholood",
+                "played": "16",
+                "pts": "23"
+            },
+            {
+                "pos": "9",
+                "team": "Al-Ettifaq",
+                "played": "16",
+                "pts": "22"
+            },
+            {
+                "pos": "10",
+                "team": "Al-Diriyah",
+                "played": "16",
+                "pts": "20"
+            },
+            {
+                "pos": "11",
+                "team": "Al-Khaleej",
+                "played": "16",
+                "pts": "16"
+            },
+            {
+                "pos": "12",
+                "team": "Al-Fayha",
+                "played": "16",
+                "pts": "15"
+            },
+            {
+                "pos": "13",
+                "team": "Al Faisaly",
+                "played": "16",
+                "pts": "14"
+            },
+            {
+                "pos": "14",
+                "team": "Al-Hazem",
+                "played": "16",
+                "pts": "13"
+            },
+            {
+                "pos": "15",
+                "team": "Al-Riyadh",
+                "played": "16",
+                "pts": "13"
+            },
+            {
+                "pos": "16",
+                "team": "Al-Taawoun",
+                "played": "16",
+                "pts": "12"
+            },
+            {
+                "pos": "17",
+                "team": "Al-Fateh",
+                "played": "16",
+                "pts": "9"
+            },
+            {
+                "pos": "18",
+                "team": "Abha",
+                "played": "16",
+                "pts": "5"
+            }
+        ],
+        "last_updated": "2026-12-31T03:30:55.112572"
+    },
+    "792155307": {
+        "matchup": "Al-Ittihad Jeddah – Al-Taawoun",
+        "event_url": "https://livetv.sx/enx/eventinfo/792155307_al_ittihad_dzhidda_al_taavun_burayda/",
+        "competition": "Saudi Arabia. Pro League",
+        "date_time": "31 December at 18:00",
+        "parsed_datetime": "2026-12-31T18:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al-Ittihad Jeddah",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/25435.gif"
+            },
+            {
+                "team_name": "Al-Taawoun",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/30596.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [
+            {
+                "pos": "1",
+                "team": "Al-Hilal Riyadh",
+                "played": "16",
+                "pts": "43"
+            },
+            {
+                "pos": "2",
+                "team": "Al Nassr",
+                "played": "16",
+                "pts": "40"
+            },
+            {
+                "pos": "3",
+                "team": "Al Quadisiya",
+                "played": "16",
+                "pts": "37"
+            },
+            {
+                "pos": "4",
+                "team": "Al Ahli Jeddah",
+                "played": "16",
+                "pts": "34"
+            },
+            {
+                "pos": "5",
+                "team": "Al-Ittihad Jeddah",
+                "played": "16",
+                "pts": "33"
+            },
+            {
+                "pos": "6",
+                "team": "Al-Shabab Riyadh",
+                "played": "16",
+                "pts": "24"
+            },
+            {
+                "pos": "7",
+                "team": "Neom",
+                "played": "16",
+                "pts": "23"
+            },
+            {
+                "pos": "8",
+                "team": "Al-Kholood",
+                "played": "16",
+                "pts": "23"
+            },
+            {
+                "pos": "9",
+                "team": "Al-Ettifaq",
+                "played": "16",
+                "pts": "22"
+            },
+            {
+                "pos": "10",
+                "team": "Al-Diriyah",
+                "played": "16",
+                "pts": "20"
+            },
+            {
+                "pos": "11",
+                "team": "Al-Khaleej",
+                "played": "16",
+                "pts": "16"
+            },
+            {
+                "pos": "12",
+                "team": "Al-Fayha",
+                "played": "16",
+                "pts": "15"
+            },
+            {
+                "pos": "13",
+                "team": "Al Faisaly",
+                "played": "16",
+                "pts": "14"
+            },
+            {
+                "pos": "14",
+                "team": "Al-Hazem",
+                "played": "16",
+                "pts": "13"
+            },
+            {
+                "pos": "15",
+                "team": "Al-Riyadh",
+                "played": "16",
+                "pts": "13"
+            },
+            {
+                "pos": "16",
+                "team": "Al-Taawoun",
+                "played": "16",
+                "pts": "12"
+            },
+            {
+                "pos": "17",
+                "team": "Al-Fateh",
+                "played": "16",
+                "pts": "9"
+            },
+            {
+                "pos": "18",
+                "team": "Abha",
+                "played": "16",
+                "pts": "5"
+            }
+        ],
+        "last_updated": "2026-12-31T03:30:55.112576"
+    },
+    "783143153": {
+        "matchup": "Al-Karkh – Zakho",
+        "event_url": "https://livetv.sx/enx/eventinfo/783143153_al_karh_zahu/",
+        "competition": "Iraq. Stars League",
+        "date_time": "31 December at 12:15",
+        "parsed_datetime": "2026-12-31T12:15:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al-Karkh",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/37001.gif"
+            },
+            {
+                "team_name": "Zakho",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/38351.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-31T03:30:55.137789"
+    },
+    "783143154": {
+        "matchup": "Al-Gharraf – Al-Karma",
+        "event_url": "https://livetv.sx/enx/eventinfo/783143154_al_garraf_al_karma/",
+        "competition": "Iraq. Stars League",
+        "date_time": "31 December at 14:30",
+        "parsed_datetime": "2026-12-31T14:30:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Al-Gharraf",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/35790.gif"
+            },
+            {
+                "team_name": "Al-Karma",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/33994.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-31T03:30:55.594160"
+    },
+    "783143145": {
+        "matchup": "Naft Maysan – Karbalaa",
+        "event_url": "https://livetv.sx/enx/eventinfo/783143145_naft_maysan_kerbela/",
+        "competition": "Iraq. Stars League",
+        "date_time": "31 December at 17:00",
+        "parsed_datetime": "2026-12-31T17:00:00",
+        "is_live": false,
+        "team_logos": [
+            {
+                "team_name": "Naft Maysan",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/10784.gif"
+            },
+            {
+                "team_name": "Karbalaa",
+                "logo_url": "https://cdn.livetv954.me/img/teams/fullsize/ods/23280.gif"
+            }
+        ],
+        "streams": [],
+        "starting_lineups": {
+            "home_team": [],
+            "away_team": []
+        },
+        "league_table": [],
+        "last_updated": "2026-12-31T03:30:55.613651"
     }
 }
